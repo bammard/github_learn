@@ -1,2 +1,6 @@
-# github_learn
-Introducing GIThub
+# github\_learn
+
+Introducing GitHub
+
+I am editing the README file. Adding some more details about the project description.
+
